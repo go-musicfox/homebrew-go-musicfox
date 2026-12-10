@@ -5,20 +5,20 @@
 class GoMusicfoxNightly < Formula
   desc "Nightly build of the go-musicfox terminal music player"
   homepage "https://github.com/go-musicfox/go-musicfox"
-  version "5.3.1-nightly.20261209.0636e7d"
+  version "5.3.1-nightly.20261210.6402f71"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/go-musicfox/go-musicfox/releases/download/v5.3.1-nightly.20261209.0636e7d/go-musicfox_5.3.1-nightly.20261209.0636e7d_darwin_amd64.zip"
-      sha256 "d5e6a598856eae7d7c6cf5935e1a3ec56add41dccf9d9be54a0c6eb4e5ca42d3"
+      url "https://github.com/go-musicfox/go-musicfox/releases/download/v5.3.1-nightly.20261210.6402f71/go-musicfox_5.3.1-nightly.20261210.6402f71_darwin_amd64.zip"
+      sha256 "c04c625ffabbf0d15fb9abf9694368b34bda618975a980087d0d918cf3495168"
 
       define_method(:install) do
         bin.install "musicfox"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/go-musicfox/go-musicfox/releases/download/v5.3.1-nightly.20261209.0636e7d/go-musicfox_5.3.1-nightly.20261209.0636e7d_darwin_arm64.zip"
-      sha256 "a87256c9532e4c0677d1c7b9eb863dd8f9699c615e631b93257a1fd2bda4665f"
+      url "https://github.com/go-musicfox/go-musicfox/releases/download/v5.3.1-nightly.20261210.6402f71/go-musicfox_5.3.1-nightly.20261210.6402f71_darwin_arm64.zip"
+      sha256 "6072f0a81de584281d6ace56a9b92fcee6fd771e95b9217f7876ec48d3516343"
 
       define_method(:install) do
         bin.install "musicfox"
@@ -28,22 +28,22 @@ class GoMusicfoxNightly < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/go-musicfox/go-musicfox/releases/download/v5.3.1-nightly.20261209.0636e7d/go-musicfox_5.3.1-nightly.20261209.0636e7d_linux_amd64.zip"
-      sha256 "9a48cdff7ec59c27bbb60d9c7e7414d2cb31ee9213b22e6b6781311881e66e23"
+      url "https://github.com/go-musicfox/go-musicfox/releases/download/v5.3.1-nightly.20261210.6402f71/go-musicfox_5.3.1-nightly.20261210.6402f71_linux_amd64.zip"
+      sha256 "d2447cfbb548053039215300daf62bc46cafcd5ff0a661dadc8de8d140ac0560"
       define_method(:install) do
         bin.install "musicfox"
       end
     end
     if Hardware::CPU.arm? && !Hardware::CPU.is_64_bit?
-      url "https://github.com/go-musicfox/go-musicfox/releases/download/v5.3.1-nightly.20261209.0636e7d/go-musicfox_5.3.1-nightly.20261209.0636e7d_linux_arm.zip"
-      sha256 "029d28f122263a68b32c9d1dc20420105009909f87a6e22e8af6c666ad4054c0"
+      url "https://github.com/go-musicfox/go-musicfox/releases/download/v5.3.1-nightly.20261210.6402f71/go-musicfox_5.3.1-nightly.20261210.6402f71_linux_arm.zip"
+      sha256 "bc6b2699410ad9c21cdef70e804b38c204e1ba27fe05de99c90c837c94cedd53"
       define_method(:install) do
         bin.install "musicfox"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/go-musicfox/go-musicfox/releases/download/v5.3.1-nightly.20261209.0636e7d/go-musicfox_5.3.1-nightly.20261209.0636e7d_linux_arm64.zip"
-      sha256 "416f7101e84c8c3435b8bc771793f020f1b798e0b7b3e3c6c85921cd77e5d53b"
+      url "https://github.com/go-musicfox/go-musicfox/releases/download/v5.3.1-nightly.20261210.6402f71/go-musicfox_5.3.1-nightly.20261210.6402f71_linux_arm64.zip"
+      sha256 "69e7753fa57a2e67395418dd3e0d811da42525583dc3567cf480348c8dccf773"
       define_method(:install) do
         bin.install "musicfox"
       end
