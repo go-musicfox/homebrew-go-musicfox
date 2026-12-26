@@ -5,12 +5,12 @@
 class GoMusicfox < Formula
   desc "go-musicfox是musicfox的重写版，使用Go编写的网易云音乐命令行程序。"
   homepage "https://github.com/go-musicfox/go-musicfox"
-  version "5.4.0"
+  version "5.5.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/go-musicfox/go-musicfox/releases/download/v5.4.0/go-musicfox_5.4.0_darwin_amd64.zip"
-      sha256 "e0c7d534e0a931f29dbad3fac1bb4765dcfa60fafe30871dd1be0a05e1a78077"
+      url "https://github.com/go-musicfox/go-musicfox/releases/download/v5.5.0/go-musicfox_5.5.0_darwin_amd64.zip"
+      sha256 "ee55d7ad3eca94483daaeb425f69b41bee59e8f66abaa1999d075b63f679328e"
 
       define_method(:install) do
         system 'echo', '-e', "\033[1;33m给个star✨吧~\033[0m \033[4;36mhttps://github.com/go-musicfox/go-musicfox \033[0m"
@@ -28,8 +28,8 @@ class GoMusicfox < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/go-musicfox/go-musicfox/releases/download/v5.4.0/go-musicfox_5.4.0_darwin_arm64.zip"
-      sha256 "25731e151df26cd99e1d75f95b2b5e8e267b234c4da6db8d2f91292a5178dbb8"
+      url "https://github.com/go-musicfox/go-musicfox/releases/download/v5.5.0/go-musicfox_5.5.0_darwin_arm64.zip"
+      sha256 "0f039d279f13b008918c6ffad198939b038b8717afa3811accec34a7230d2022"
 
       define_method(:install) do
         system 'echo', '-e', "\033[1;33m给个star✨吧~\033[0m \033[4;36mhttps://github.com/go-musicfox/go-musicfox \033[0m"
@@ -50,8 +50,8 @@ class GoMusicfox < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/go-musicfox/go-musicfox/releases/download/v5.4.0/go-musicfox_5.4.0_linux_amd64.zip"
-      sha256 "59760588146206e6af903bf144db727eb895a5934ff39ff64fa7bba3bb2d7d0b"
+      url "https://github.com/go-musicfox/go-musicfox/releases/download/v5.5.0/go-musicfox_5.5.0_linux_amd64.zip"
+      sha256 "04d24b45aba5bf2944f016827b9cd29e52f5ad1ff03a3d8e9c47402de6d00c19"
       define_method(:install) do
         system 'echo', '-e', "\033[1;33m给个star✨吧~\033[0m \033[4;36mhttps://github.com/go-musicfox/go-musicfox \033[0m"
         if build.head?
@@ -68,8 +68,8 @@ class GoMusicfox < Formula
       end
     end
     if Hardware::CPU.arm? && !Hardware::CPU.is_64_bit?
-      url "https://github.com/go-musicfox/go-musicfox/releases/download/v5.4.0/go-musicfox_5.4.0_linux_arm.zip"
-      sha256 "da6bf0f8b0e3172188059b697099662b8b00dd57265db24b87627b8fc57622ea"
+      url "https://github.com/go-musicfox/go-musicfox/releases/download/v5.5.0/go-musicfox_5.5.0_linux_arm.zip"
+      sha256 "9977ea268199e42382c5691fa43cae695144130c4421ab526cfc861b5a94f07b"
       define_method(:install) do
         system 'echo', '-e', "\033[1;33m给个star✨吧~\033[0m \033[4;36mhttps://github.com/go-musicfox/go-musicfox \033[0m"
         if build.head?
@@ -86,8 +86,8 @@ class GoMusicfox < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/go-musicfox/go-musicfox/releases/download/v5.4.0/go-musicfox_5.4.0_linux_arm64.zip"
-      sha256 "2a243acf6ff41de9f9007f4fd528146cf4c1cdec811f4c5f382c7480828d6a5f"
+      url "https://github.com/go-musicfox/go-musicfox/releases/download/v5.5.0/go-musicfox_5.5.0_linux_arm64.zip"
+      sha256 "6e6b701a17f8ad490cdc336bf928437c79fdf312fc23bb7846cdffc306b16a4b"
       define_method(:install) do
         system 'echo', '-e', "\033[1;33m给个star✨吧~\033[0m \033[4;36mhttps://github.com/go-musicfox/go-musicfox \033[0m"
         if build.head?
